@@ -1,0 +1,12 @@
+{
+  "name": "דינו־דפוסים",
+  "short_name": "דינו־דפוסים",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#DDF1FF",
+  "theme_color": "#DDF1FF",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
