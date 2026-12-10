@@ -38,6 +38,12 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--rust);outline-o
 .tk.ok{background:#E3F5DA}
 .tk.no{background:#FFE9E6;animation:shake .4s}
 .pop{animation:pop .5s}
+.seq.mat{display:grid;grid-template-columns:repeat(3,var(--t));gap:var(--g);justify-content:center}
+.tk.ar,.tk.spc{background:none}
+.tk.spc{width:calc(var(--t)*.25)}
+.tk.ar svg{width:72%}
+.choices.c4{gap:clamp(10px,2vw,24px)}
+.choices.c4 .ch{--c:clamp(74px,20vw,150px);border-radius:24px;border-width:5px}
 .sz{display:grid;place-items:center}
 .sz svg{width:100%;height:auto}
 .grp{display:grid;gap:6%;width:100%;height:100%;align-content:center;justify-items:center}
@@ -157,3 +163,8 @@ input.tx{width:100%;height:50px;border-radius:16px;border:3px solid #E6D3AC;padd
 @keyframes wob{0%,100%{transform:rotate(0)}30%{transform:rotate(-9deg)}70%{transform:rotate(9deg)}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.who{flex:1;display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,32px);justify-content:center;align-content:center;padding-block:20px 40px}
+.wcard{width:min(42vw,260px);padding:16px 12px 18px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.wcard svg{width:90%;height:auto}
+.wn{font-size:clamp(30px,5vw,42px);line-height:1.1}
+.home .bar .pill{cursor:pointer}
